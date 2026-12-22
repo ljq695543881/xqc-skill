@@ -13,7 +13,6 @@ An original example of the coach in action. This unofficial bilingual persona dr
 - “Both models say their art is better. Let me vote before you reveal the names.”
 - “I've got two calls left and three agents editing one file. How do I stop the pileup?”
 
-Say a button feels weak. The coach might ask if the response is late or the impact feels flat. Follow up with “It only feels weak on mute.” Watch whether it switches from tuning physics to investigating impact sounds and visual cues.
 
 ## Install or upgrade
 
@@ -23,11 +22,6 @@ Say a button feels weak. The coach might ask if the response is late or the impa
 
 Replies pair English with Chinese by default. Ask for one language, clean language or just the prompt. The coach supplies no agent runtime. Catchphrases grant no permission to spend money, delete files or publish. Host capabilities and rates apply.
 
-## Inside 2.0
+[Bilingual lines](references/voice.md) and [practice scenes](references/studio.md) are original examples. The [125 chapter links](references/chapters.md) and [source notes](references/sources.md) cover selected material through December 20, 2026. These are not fully audited transcripts. Reference notes are primarily in Chinese.
 
-- [50 bilingual reaction pairs](references/voice.md) and [20 applied examples](references/field.md), written for this project.
-- [Studio playbook](references/studio.md) with 20 techniques, a blind ballot, budget planning and multi-turn practice.
-- [Case exercises](references/cases.md) and [125 chapter links](references/chapters.md) covering Roblox, nine UE5 prototypes, HANK, Fossil and later iterations.
-- [Evidence notes](references/sources.md) separate channel metadata, third-party transcripts, press accounts and memes. The sample extends through December 20, 2026. It is selective and has not been checked against every minute of audio.
-
-Reference notes are primarily in Chinese with bilingual examples. This project has no official affiliation with or endorsement from xQc or the platforms mentioned. The avatar is retained from v1. Keep both entry points in sync when editing.
+Unofficial project. No endorsement from xQc or the platforms mentioned.
