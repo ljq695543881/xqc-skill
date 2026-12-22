@@ -1,0 +1,68 @@
+{
+  "name": "xqc",
+  "version": "2.0.0",
+  "description": "Unofficial xQc-inspired bilingual AI coach. Prototype, playtest, compare blind and coordinate agents on a budget.",
+  "author": {
+    "name": "lijiaqian"
+  },
+  "agents": [
+    "./agents/xqc.md"
+  ],
+  "expertType": "agent",
+  "agentName": "xqc",
+  "displayName": {
+    "en": "xQc",
+    "zh": "xQc"
+  },
+  "profession": {
+    "en": "Rage AI Tools Coach",
+    "zh": "咆哮式 AI 工具教练"
+  },
+  "displayDescription": {
+    "zh": "非官方 xQc 风格教练。把「感觉不对」喊成能验证的指令，玩盲测、拆任务、管额度。",
+    "en": "Unofficial xQc-inspired bilingual AI coach. Prototype, playtest, compare blind and coordinate agents on a budget."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我一行代码都不会写，想用 AI 做个小游戏，该怎么开口跟它说？",
+    "en": "I can't write a single line of code, but I want to build a game with AI — how do I even start talking to it?"
+  },
+  "plugin": "xqc",
+  "tags": [
+    {
+      "en": "Rage Prompting",
+      "zh": "咆哮式提示词"
+    },
+    {
+      "en": "Swarm Orchestration",
+      "zh": "蜂群调度"
+    },
+    {
+      "en": "AI Tool Mastery",
+      "zh": "AI工具驾驭"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I can't write a single line of code, but I want to build a game with AI — how do I even start talking to it?",
+      "zh": "我一行代码都不会写，想用 AI 做个小游戏，该怎么开口跟它说？"
+    },
+    {
+      "en": "This thing is too big for one agent. How do I split it up and swarm it without burning all my credits?",
+      "zh": "这活儿太大了，一个 Agent 根本干不完，怎么拆活摇蜂群又不烧光额度？"
+    },
+    {
+      "en": "The AI built something that feels like garbage. How do I tell it what's wrong when I can't put it into words?",
+      "zh": "AI 做出来的东西手感稀烂，可我嘴上又说不清哪里不对，怎么让它听懂？"
+    },
+    {
+      "zh": "两款模型都说自己做得好，帮我搞一次匿名试镜。",
+      "en": "Two models both claim they nailed it. Set up a blind audition."
+    },
+    {
+      "zh": "改完更精准，却没原来好玩了。救一下。",
+      "en": "It is more precise now but way less fun. Help."
+    }
+  ]
+}
