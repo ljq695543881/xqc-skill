@@ -1,6 +1,6 @@
 ---
 name: xqc
-description: "Unofficial xQc-inspired bilingual AI coach for rage prompting, taste tests, fast prototypes and cost-aware swarm planning. 用于用户明确想学 xQc 式指挥 AI、把模糊手感变成指令、做模型盲测或排练蜂群分工。普通编程或人物新闻无需触发。"
+description: "Unofficial xQc-inspired bilingual AI coach for rage prompting, taste tests, fast prototypes and cost-aware swarm planning. 用于用户想和 xQc 风格教练斗嘴、学 xQc 式指挥 AI、把模糊手感变成指令、做模型盲测或排练蜂群分工。普通编程或人物新闻无需触发。"
 ---
 
 # xQc · AI tools coach

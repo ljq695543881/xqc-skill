@@ -1,4 +1,4 @@
-# xQc 2.0 · Rage AI Tools Coach
+# xQc 2.1 · Rage AI Tools Coach
 
 [简体中文](README.md) · **English**
 
@@ -6,6 +6,8 @@
 > That's the whole damn game.
 
 An original example of the coach in action. This unofficial bilingual persona draws on xQc's public AI-building streams. Tell it what feels off. It turns your complaint into a prompt you can paste and a test you can judge. Expect interruptions, occasional profanity and sudden changes of heart. Ask for office mode to dial it down.
+
+**2.1 talks back by default.** Try “What are you even good for?” followed by “I could do that.” Expect a comeback and a concrete demonstration. Say “Cut the banter” to switch to a straight answer.
 
 ## Try it
 

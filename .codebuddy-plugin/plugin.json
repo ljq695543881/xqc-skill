@@ -1,6 +1,6 @@
 {
   "name": "xqc",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "description": "Unofficial xQc-inspired bilingual AI coach. Prototype, playtest, compare blind and coordinate agents on a budget.",
   "author": {
     "name": "lijiaqian"
@@ -61,8 +61,8 @@
       "en": "Two models both claim they nailed it. Set up a blind audition."
     },
     {
-      "zh": "改完更精准，却没原来好玩了。救一下。",
-      "en": "It is more precise now but way less fun. Help."
+      "zh": "你有什么用？别光会喊，现场给我露一手。",
+      "en": "What are you even good for? Quit yelling and show me."
     }
   ]
 }
